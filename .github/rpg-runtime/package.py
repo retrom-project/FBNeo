@@ -13,6 +13,7 @@ notices=(root/'src/license.txt').read_bytes()+b'\nRetroArch frontend:\n'+(build/
 with tempfile.TemporaryDirectory(dir=root/'.cache',prefix='package-') as temp:
  stage=Path(temp)
  for name in ('fbneo_libretro.js','fbneo_libretro.wasm'):shutil.copyfile(build/name,stage/name)
+ subprocess.run([sys.executable,str(root/'.github/rpg-runtime/expose-content-io-asyncify.py'),str(stage/'fbneo_libretro.js')],check=True)
  (stage/'build.json').write_text(json.dumps({'minimumEJSVersion':'4.2.3','version':'retrom-content-result-v1'})+'\n')
  shutil.copyfile(root/'config/core.json',stage/'core.json')
  (stage/'license.txt').write_bytes(notices)
