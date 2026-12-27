@@ -38,6 +38,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="2048fp" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>2048 Fibo+ (HB)</description>
+		<year>2026</year>
+		<manufacturer>DiTnera</manufacturer>
+		<rom name="2048 Fibo+ (2026)(DiTnera).sfc" size="131072" crc="a3e5b01c"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="3ninjaskbtp" cloneof="3ninjaskb" romof="3ninjaskb" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>3 Ninjas Kick Back (Hack, Portuguese v1.7)</description>
@@ -1405,6 +1414,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="balance67" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Balance 67 (HB)</description>
+		<year>2026</year>
+		<manufacturer>DiTnera</manufacturer>
+		<rom name="Balance 67 (2026)(DiTnera).sfc" size="131072" crc="1eca7b04"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="ballz3d" romof="dsp1b" sourcefile="snes/d_snes.cpp">
 		<comment>DSP-1B enhancement chip</comment>
 		<description>Ballz 3D: Fighting at Its Ballziest (USA)</description>
@@ -1511,6 +1529,15 @@
 		<year>2017</year>
 		<manufacturer>DeJap Translations, Docrow</manufacturer>
 		<rom name="Bastard!! - Dark God of Destruction T-Eng 'Easy Spells' (2017)(DeJap Translations, Docrow).sfc" size="2097664" crc="564504cf"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="batida" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Batida (HB)</description>
+		<year>2026</year>
+		<manufacturer>DiTnera</manufacturer>
+		<rom name="Batida (2026)(DiTnera).sfc" size="262144" crc="379caf5f"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -4037,6 +4064,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="dangdave" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Dangerous Dave (HB, v0.1)</description>
+		<year>2026</year>
+		<manufacturer>ludufre</manufacturer>
+		<rom name="Dangerous Dave v0.1 (2026)(ludufre).sfc" size="1048576" crc="11333e54"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="dariusforce" cloneof="supernova" romof="supernova" sourcefile="snes/d_snes.cpp">
 		<description>Darius Force (Japan)</description>
 		<year>1993</year>
@@ -5223,6 +5259,22 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="downworldte" sourcefile="snes/d_snes.cpp">
+		<description>Down the World - Mervil's Ambition (Hack, English v1.1.0-beta)</description>
+		<year>2026</year>
+		<manufacturer>pzapzap</manufacturer>
+		<rom name="Down the World - Mervil's Ambition T-Eng v1.1.0-beta (2026)(pzapzap).sfc" size="4194304" crc="4c87ed04"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="downworld" cloneof="downworldte" romof="downworldte" sourcefile="snes/d_snes.cpp">
+		<description>Down the World - Mervil's Ambition (Japan)</description>
+		<year>1994</year>
+		<manufacturer>ASCII Corp.</manufacturer>
+		<rom name="Down the World - Mervil's Ambition (J)(1994)(ASCII).sfc" size="2097152" crc="f1110fad"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="drmario" sourcefile="snes/d_snes.cpp">
 		<description>Dr. Mario (Japan)</description>
 		<year>1998</year>
@@ -5757,6 +5809,15 @@
 		<year>1995</year>
 		<manufacturer>Playmates Interactive Ent.</manufacturer>
 		<rom name="Earthworm Jim 2 (U)(1995)(Playmates).sfc" size="3145728" crc="393de197"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="echo" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>ECHO (HB)</description>
+		<year>2026</year>
+		<manufacturer>DiTnera</manufacturer>
+		<rom name="ECHO (2026)(DiTnera).sfc" size="131072" crc="684427f6"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -6693,6 +6754,33 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="find87v2" cloneof="find87" romof="find87" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Find 87 (HB, v2)</description>
+		<year>2026</year>
+		<manufacturer>DiTnera</manufacturer>
+		<rom name="Find 87 v2 (2026)(DiTnera).sfc" size="262144" crc="797eb82b"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="find87" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Find 87 (HB, v3)</description>
+		<year>2026</year>
+		<manufacturer>DiTnera</manufacturer>
+		<rom name="Find 87 v3 (2026)(DiTnera).sfc" size="262144" crc="973cc7a2"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="fio" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>FIO (HB)</description>
+		<year>2026</year>
+		<manufacturer>DiTnera</manufacturer>
+		<rom name="FIO (2026)(DiTnera).sfc" size="262144" crc="c7f21be4"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="fireemblem4te" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Fire Emblem: Genealogy of the Holy War (Hack, English v1.01)</description>
@@ -7342,11 +7430,37 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="daikugensan" sourcefile="snes/d_snes.cpp">
+	<game name="daikugensante" sourcefile="snes/d_snes.cpp">
+		<description>Ganbare! Daiku no Gen-san (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>Retroplaying BCN</manufacturer>
+		<rom name="Ganbare! Daiku no Gen-san T-Eng (2026)(Retroplaying BCN).sfc" size="2097152" crc="1299babb"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="daikugensan" cloneof="daikugensante" romof="daikugensante" sourcefile="snes/d_snes.cpp">
 		<description>Ganbare! Daiku no Gen-san (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Irem Corp.</manufacturer>
 		<rom name="Ganbare! Daiku no Gen-san (J)(1993)(Irem Corp.).sfc" size="1048576" crc="206bd866"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="daikugensanfr" cloneof="daikugensante" romof="daikugensante" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Ganbare! Daiku no Gen-san - FastROM (Hack)</description>
+		<year>2023</year>
+		<manufacturer>kandowontu</manufacturer>
+		<rom name="Ganbare! Daiku no Gen-san - FastROM (2023)(kandowontu).sfc" size="1048576" crc="b6cc7c94"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="daikugensanfrte" cloneof="daikugensante" romof="daikugensante" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Ganbare! Daiku no Gen-san - FastROM (Hack, English)</description>
+		<year>2023-26</year>
+		<manufacturer>kandowontu &amp; Retroplaying BCN</manufacturer>
+		<rom name="Ganbare! Daiku no Gen-san - FastROM T-Eng (2023-26)(kandowontu &amp; Retroplaying BCN).sfc" size="2097152" crc="579ba3de"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -10613,6 +10727,22 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="lovequestte" sourcefile="snes/d_snes.cpp">
+		<description>Love Quest (Hack, English v1.1.0-beta)</description>
+		<year>2026</year>
+		<manufacturer>pzapzap</manufacturer>
+		<rom name="Love Quest T-Eng v1.1.0-beta (2026)(pzapzap).sfc" size="3145728" crc="47b42865"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="lovequest" cloneof="lovequestte" romof="lovequestte" sourcefile="snes/d_snes.cpp">
+		<description>Love Quest (Japan)</description>
+		<year>1995</year>
+		<manufacturer>Tokuma Shoten</manufacturer>
+		<rom name="Love Quest (J)(1995)(Tokuma Shoten).sfc" size="1572864" crc="92fad6fc"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="luckyluke" sourcefile="snes/d_snes.cpp">
 		<description>Lucky Luke (Euro)</description>
 		<year>1997</year>
@@ -12526,6 +12656,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="nemeshit" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Nemeshit (HB)</description>
+		<year>2026</year>
+		<manufacturer>Clankerbast Software</manufacturer>
+		<rom name="Nemeshit (2026)(Clankerbast Software).sfc" size="4194304" crc="388fea7c"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="neugiertp" cloneof="neugierte" romof="neugierte" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Neugier: De Volta a Casa (Hack, Portuguese)</description>
@@ -13719,6 +13858,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="pocketgravity" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Pocket Gravity (HB)</description>
+		<year>2026</year>
+		<manufacturer>DiTnera</manufacturer>
+		<rom name="Pocket Gravity (2026)(DiTnera).sfc" size="131072" crc="1f174fa8"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="pocketmonster" sourcefile="snes/d_snes.cpp">
 		<description>Pocket Monster (USA) (Unl)</description>
 		<year>1999</year>
@@ -14630,6 +14778,15 @@
 		<year>2009</year>
 		<manufacturer>SENSOR&amp;KV&amp;SATAN</manufacturer>
 		<rom name="Return of Double Dragon - Threat from the East h7hard-1909096 (2009)(SENSOR&amp;KV&amp;SATAN).sfc" size="1048576" crc="56192693"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="returndoubledragonp" cloneof="returndoubledragonev" romof="returndoubledragonev" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Return of Double Dragon PLUS (Hack, v0.9)</description>
+		<year>2026</year>
+		<manufacturer>Jackic</manufacturer>
+		<rom name="Return of Double Dragon PLUS v0.9 (2026)(Jackic).sfc" size="2097152" crc="62d3188c"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -16607,6 +16764,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="starfoxcfx3" sourcefile="snes/d_snes.cpp">
+		<comment>Hack, Super FX GSU-3 enhancement chip</comment>
+		<description>Star Fox Collection FX3 (Hack, v1.0.1)</description>
+		<year>2026</year>
+		<manufacturer>kandowontu</manufacturer>
+		<rom name="Star Fox Collection FX3 v1.0.1 (2026)(kandowontu).sfc" size="4194304" crc="97b253ab"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="starfoxex" cloneof="starfox" romof="starfox" sourcefile="snes/d_snes.cpp">
 		<comment>Hack, Super FX GSU-1 enhancement chip</comment>
 		<description>Star Fox EX (Hack, v1.11.02b)</description>
@@ -17066,6 +17232,15 @@
 		<year>1993</year>
 		<manufacturer>Konami</manufacturer>
 		<rom name="Sunset Riders (U)(1993)(Konami).sfc" size="1048576" crc="52ada404"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="supaplex" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew, SA-1 enhancement CPU</comment>
+		<description>Supaplex (HB, v0.2)</description>
+		<year>2026</year>
+		<manufacturer>ludufre</manufacturer>
+		<rom name="Supaplex v0.2 (2026)(ludufre).sfc" size="4194304" crc="146e59dc"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -17817,6 +17992,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="superdoubledragonp" cloneof="returndoubledragonev" romof="returndoubledragonev" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Double Dragon PLUS (Hack, v0.9)</description>
+		<year>2026</year>
+		<manufacturer>Jackic</manufacturer>
+		<rom name="Super Double Dragon PLUS v0.9 (2026)(Jackic).sfc" size="2097152" crc="60e7aa93"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="supdrakkhen" cloneof="dragonview" romof="dragonview" sourcefile="snes/d_snes.cpp">
 		<description>Super Drakkhen (Japan)</description>
 		<year>1994</year>
@@ -18385,10 +18569,10 @@
 	</game>
 	<game name="supermkartfse" cloneof="supermkart" romof="supermkart" sourcefile="snes/d_snes.cpp">
 		<comment>Hack, DSP-1B enhancement chip</comment>
-		<description>Super Mario Kart - Fullscreen Edition (Hack, v1.5)</description>
+		<description>Super Mario Kart - Fullscreen Edition (Hack, v2.0)</description>
 		<year>2026</year>
 		<manufacturer>Psicopompo</manufacturer>
-		<rom name="Super Mario Kart - Fullscreen Edition v1.5 (2026)(Psicopompo).sfc" size="1048576" crc="6af5145e"/>
+		<rom name="Super Mario Kart - Fullscreen Edition v2.0 (2026)(Psicopompo).sfc" size="1048576" crc="e9b8c210"/>
 		<rom name="dsp1b.bin" merge="dsp1b.bin" size="10240" crc="453557e0"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>

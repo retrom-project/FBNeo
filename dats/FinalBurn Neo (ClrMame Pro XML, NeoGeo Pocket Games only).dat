@@ -14,10 +14,10 @@
 	</header>
 	<game name="2048" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
 		<comment>Homebrew</comment>
-		<description>2048 (HB, v1.1)</description>
+		<description>2048 (HB, v1.2)</description>
 		<year>2026</year>
 		<manufacturer>Hardhat Warrior</manufacturer>
-		<rom name="2048 v1.1 (2026)(Hardhat Warrior).ngp" size="2097152" crc="b40b0383"/>
+		<rom name="2048 v1.2 (2026)(Hardhat Warrior).ngp" size="2097152" crc="396c7519"/>
 		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
 		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
@@ -230,7 +230,7 @@
 		<description>Bubble Bobble (HB, Demo)</description>
 		<year>2026</year>
 		<manufacturer>Chris Ahchay</manufacturer>
-		<rom name="Bubble Bobble Demo (2026)(Chris Ahchay).ngp" size="2226982" crc="16d265b2"/>
+		<rom name="Bubble Bobble Demo (2026)(Chris Ahchay).ngp" size="2230574" crc="c8bd0f41"/>
 		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
 		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
@@ -637,7 +637,7 @@
 		<description>Gardenia (HB, v1.4)</description>
 		<year>2026</year>
 		<manufacturer>Chris Ahchay</manufacturer>
-		<rom name="Gardenia v1.4 (2026)(Chris Ahchay).ngp" size="2097152" crc="ef30cb24"/>
+		<rom name="Gardenia v1.4 (2026)(Chris Ahchay).ngp" size="2097152" crc="6bf8b0aa"/>
 		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
 		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
@@ -866,6 +866,17 @@
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="ogrebatle" cloneof="ogrebatl" romof="ogrebatl" sourcefile="pst90s/d_ngp.cpp">
+		<comment>Hack</comment>
+		<description>Legend of Ogre Battle Gaiden, The: Prince of Zenobia (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>scienceandresearch</manufacturer>
+		<rom name="Legend of Ogre Battle Gaiden, The - Prince of Zenobia T-Eng (2026)(scienceandresearch).ngp" size="2097152" crc="efb42439"/>
+		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
+		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
+		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="liftm" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
 		<comment>Homebrew</comment>
 		<description>Lift Mini (HB)</description>
@@ -1024,10 +1035,10 @@
 	</game>
 	<game name="minesweep" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
 		<comment>Homebrew</comment>
-		<description>Minesweeper (HB, v1.0)</description>
+		<description>Minesweeper (HB, v1.1)</description>
 		<year>2026</year>
 		<manufacturer>Hardhat Warrior</manufacturer>
-		<rom name="Minesweeper v1.0 (2026)(Hardhat Warrior).ngp" size="2097152" crc="34d50e35"/>
+		<rom name="Minesweeper v1.1 (2026)(Hardhat Warrior).ngp" size="2097152" crc="d2dcf62c"/>
 		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
 		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
@@ -1085,12 +1096,23 @@
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="neobowling" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
+	<game name="neobowlingb" cloneof="neobowling" romof="neobowling" sourcefile="pst90s/d_ngp.cpp">
 		<comment>Homebrew</comment>
-		<description>Neo Bowling (HB)</description>
+		<description>Neo Bowling (HB, Beta)</description>
 		<year>2026</year>
 		<manufacturer>Hardhat Warrior</manufacturer>
-		<rom name="Neo Bowling (2026)(Hardhat Warrior).ngp" size="2097152" crc="df4d1720"/>
+		<rom name="Neo Bowling Beta (2026)(Hardhat Warrior).ngp" size="2097152" crc="df4d1720"/>
+		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
+		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
+		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="neobowling" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
+		<comment>Homebrew</comment>
+		<description>Neo Bowling (HB, v0.9)</description>
+		<year>2026</year>
+		<manufacturer>Hardhat Warrior</manufacturer>
+		<rom name="Neo Bowling v0.9 (2026)(Hardhat Warrior).ngp" size="2097152" crc="90e9e1cb"/>
 		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
 		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
@@ -1294,10 +1316,10 @@
 	</game>
 	<game name="overrev" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
 		<comment>Homebrew</comment>
-		<description>Over Rev (HB, v1.0)</description>
+		<description>Over Rev (HB, v2.0)</description>
 		<year>2026</year>
 		<manufacturer>Tixul</manufacturer>
-		<rom name="Over Rev v1.0 (2026)(Tixul).ngp" size="2097152" crc="41722bb0"/>
+		<rom name="Over Rev v2.0 (2026)(Tixul).ngp" size="2097152" crc="bd6dcde5"/>
 		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
 		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
@@ -1500,6 +1522,17 @@
 		<year>1999</year>
 		<manufacturer>SNK - Yumekobo</manufacturer>
 		<rom name="Pocket Tennis Color - Pocket Sports Series (World)(1999)(SNK - Yumekobo).ngp" size="524288" crc="d8590b96"/>
+		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
+		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
+		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="princeper" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
+		<comment>Homebrew</comment>
+		<description>Prince of Persia (HB)</description>
+		<year>2026</year>
+		<manufacturer>JAJABINX35</manufacturer>
+		<rom name="Prince of Persia (2026)(JAJABINX35).ngp" size="2097152" crc="c381be55"/>
 		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
 		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
@@ -1902,6 +1935,17 @@
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="sokoban" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
+		<comment>Homebrew</comment>
+		<description>Sokoban (HB, v1.0)</description>
+		<year>2026</year>
+		<manufacturer>Hardhat Warrior</manufacturer>
+		<rom name="Sokoban v1.0 (2026)(Hardhat Warrior).ngp" size="2097152" crc="324de189"/>
+		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
+		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
+		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="solitaire" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
 		<comment>Homebrew</comment>
 		<description>Solitaire (HB)</description>
@@ -1968,10 +2012,10 @@
 	</game>
 	<game name="sudoku" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
 		<comment>Homebrew</comment>
-		<description>Sudoku (HB, v1.0)</description>
+		<description>Sudoku (HB, v1.1)</description>
 		<year>2026</year>
 		<manufacturer>Hardhat Warrior</manufacturer>
-		<rom name="Sudoku v1.0 (2026)(Hardhat Warrior).ngp" size="2097152" crc="e637b177"/>
+		<rom name="Sudoku v1.1 (2026)(Hardhat Warrior).ngp" size="2097152" crc="42db8680"/>
 		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
 		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>
@@ -2076,10 +2120,10 @@
 	</game>
 	<game name="xenon2" romof="ngp" sourcefile="pst90s/d_ngp.cpp">
 		<comment>Homebrew</comment>
-		<description>Xenon 2: Megablast (HB)</description>
+		<description>Xenon 2: Megablast (HB, v0.7.1)</description>
 		<year>2026</year>
 		<manufacturer>Napomex</manufacturer>
-		<rom name="Xenon 2 - Megablast (2026)(Napomex).ngp" size="1699089" crc="134628f3"/>
+		<rom name="Xenon 2 - Megablast v0.7.1 (2026)(Napomex).ngp" size="3099740" crc="8467cea5"/>
 		<rom name="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin" size="65536" crc="6232df8d"/>
 		<rom name="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" merge="SNK Neo-Geo Pocket Color BIOS (1999)(SNK)(en-ja).bin" size="65536" crc="6eeb6f40"/>
 		<video type="raster" orientation="horizontal" width="160" height="152" aspectx="4" aspecty="3"/>

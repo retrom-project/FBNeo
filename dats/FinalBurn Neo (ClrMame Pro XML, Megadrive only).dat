@@ -172,10 +172,10 @@
 		<driver status="good"/>
 	</game>
 	<game name="atetris" sourcefile="megadrive/d_megadrive.cpp">
-		<description>A-Tetris (HB, Alfa)</description>
+		<description>A-Tetris (HB, Alfa 2)</description>
 		<year>2026</year>
 		<manufacturer>Amiguetes Soft</manufacturer>
-		<rom name="A-Tetris Alfa (2026)(Amiguetes Soft).bin" size="3919872" crc="4976dd17"/>
+		<rom name="A-Tetris Alfa 2 (2026)(Amiguetes Soft).bin" size="4192744" crc="b14244da"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1013,6 +1013,15 @@
 		<year>1996</year>
 		<manufacturer>Midway</manufacturer>
 		<rom name="Arcade's Greatest Hits (Euro)(1996)(Midway).bin" size="524288" crc="c0dce0e5"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="arcadiama" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Arcadiama (HB, v1.03)</description>
+		<year>2026</year>
+		<manufacturer>NK</manufacturer>
+		<rom name="Arcadiama v1.03 (2026)(NK).bin" size="2752512" crc="d2951706"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -2279,6 +2288,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="bioblade" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Bio Blade: A Star Odyssey (HB)</description>
+		<year>2026</year>
+		<manufacturer>Berk Devs</manufacturer>
+		<rom name="Bio Blade - A Star Odyssey (2026)(Berk Devs).bin" size="655360" crc="9072be7c"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="biohazrb" sourcefile="megadrive/d_megadrive.cpp">
 		<description>Bio Hazard Battle (Euro, USA)</description>
 		<year>1992</year>
@@ -2324,19 +2342,19 @@
 	</game>
 	<game name="bssf2gqc" cloneof="ssf2" romof="ssf2" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Hack, NB: also applied 'NoPause' patch.</comment>
-		<description>Bishoujo Super Street Fighter II: Glamor Queen (Hack, v2.9C Censored)</description>
-		<year>2025</year>
+		<description>Bishoujo Super Street Fighter II: Glamor Queen (Hack, v3.0 Censored)</description>
+		<year>2025-26</year>
 		<manufacturer>Yoni Arousement</manufacturer>
-		<rom name="Bishoujo Super Street Fighter II - Glamor Queen v2.9C Censored (2025)(Yoni Arousement).bin" size="5242880" crc="bc29b098"/>
+		<rom name="Bishoujo Super Street Fighter II - Glamor Queen v3.0 Censored (2025-26)(Yoni Arousement).bin" size="5242880" crc="8357551c"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="bssf2gq" cloneof="ssf2" romof="ssf2" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Hack, NB: also applied 'NoPause' patch.</comment>
-		<description>Bishoujo Super Street Fighter II: Glamor Queen (Hack, v2.9C)</description>
-		<year>2025</year>
+		<description>Bishoujo Super Street Fighter II: Glamor Queen (Hack, v3.0)</description>
+		<year>2025-26</year>
 		<manufacturer>Yoni Arousement</manufacturer>
-		<rom name="Bishoujo Super Street Fighter II - Glamor Queen v2.9C (2025)(Yoni Arousement).bin" size="5242880" crc="10db162f"/>
+		<rom name="Bishoujo Super Street Fighter II - Glamor Queen v3.0 (2025-26)(Yoni Arousement).bin" size="5242880" crc="fed31aa8"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -2351,10 +2369,10 @@
 	</game>
 	<game name="blacktiger" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Black Tiger (HB, v1.7)</description>
+		<description>Black Tiger (HB, v1.9.1)</description>
 		<year>2026</year>
 		<manufacturer>rester159</manufacturer>
-		<rom name="Black Tiger v1.7 (2026)(rester159).bin" size="4194304" crc="3e195ffb"/>
+		<rom name="Black Tiger v1.9.1 (2026)(rester159).bin" size="4194304" crc="a1b19794"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -2952,6 +2970,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="cabal" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Cabal (HB, v1.0)</description>
+		<year>2026</year>
+		<manufacturer>Oldschool Is Beautiful</manufacturer>
+		<rom name="Cabal v1.0 (2026)(Oldschool Is Beautiful).bin" size="4194304" crc="06dc93c5"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="cadashs" cloneof="cadash" romof="cadash" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Hack</comment>
 		<description>Cadash (Hack, Spanish)</description>
@@ -3273,6 +3300,15 @@
 		<year>2026</year>
 		<manufacturer>Andor</manufacturer>
 		<rom name="Castlevania - Circle of the Moon Demo (2026)(Andor).bin" size="7077888" crc="92137666"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="catabyss3d" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Catacomb Abyss 3D, The (HB, v0.0.1)</description>
+		<year>2026</year>
+		<manufacturer>haroldo-ok</manufacturer>
+		<rom name="Catacomb Abyss 3D, The v0.0.1 (2026)(haroldo-ok).bin" size="2883584" crc="b7375b10"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -5212,6 +5248,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="diceroyal" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Dice Royal (HB, Alpha)</description>
+		<year>2026</year>
+		<manufacturer>Grave Games</manufacturer>
+		<rom name="Dice Royal Alpha (2026)(Grave Games).bin" size="262144" crc="0c8b6016"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="dicktrs" cloneof="dicktr" romof="dicktr" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Hack</comment>
 		<description>Dick Tracy (Hack, Spanish)</description>
@@ -5986,6 +6031,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="dundurban" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Dungeon Durban (HB, v0.9.1)</description>
+		<year>2026</year>
+		<manufacturer>Durban Games</manufacturer>
+		<rom name="Dungeon Durban v0.9.1 (2026)(Durban Games).bin" size="1966080" crc="d2a02888"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="ddwares" sourcefile="megadrive/d_megadrive.cpp">
 		<description>Dungeons &amp; Dragons - Warriors of the Eternal Sun (Euro, USA)</description>
 		<year>1992</year>
@@ -6195,6 +6249,15 @@
 		<year>2024</year>
 		<manufacturer>Ancient</manufacturer>
 		<rom name="Earthion - Fall 2024 Demo (2024)(Ancient).bin" size="6946816" crc="f3e4f17e"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="earthionrgs26" cloneof="earthione" romof="earthione" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Earthion - Retro Game Summit 2026 (HB)</description>
+		<year>2026</year>
+		<manufacturer>Ancient</manufacturer>
+		<rom name="Earthion - Retro Game Summit 2026 (2026)(Ancient).bin" size="7340032" crc="d911e0b5"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -7275,6 +7338,15 @@
 		<year>2022</year>
 		<manufacturer>Manganga Team</manufacturer>
 		<rom name="Fight Game II 3000 (2022)(Manganga Team).bin" size="4194304" crc="769de2f6"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="fightpub" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Fight Pub (HB, v0.5.3)</description>
+		<year>2026</year>
+		<manufacturer>Dead House Studios</manufacturer>
+		<rom name="Fight Pub v0.5.3 (2026)(Dead House Studios).bin" size="786432" crc="f9aac5d3"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -8814,12 +8886,21 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="hangon" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Hang-On (HB, v1.11T)</description>
+		<year>2026</year>
+		<manufacturer>ShinobiZ</manufacturer>
+		<rom name="Hang-On v1.11T (2026)(ShinobiZ).bin" size="4194304" crc="7616cf34"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="hangonjrarc" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Hang-On Jr. - Arcade Port (HB)</description>
+		<description>Hang-On Jr. (HB)</description>
 		<year>2026</year>
 		<manufacturer>yosoynacho</manufacturer>
-		<rom name="Hang-On Jr. - Arcade Port (2026)(yosoynacho).bin" size="270416" crc="bf2dc938"/>
+		<rom name="Hang-On Jr. (2026)(yosoynacho).bin" size="270416" crc="bf2dc938"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -9245,15 +9326,6 @@
 		<year>1994</year>
 		<manufacturer>Konami</manufacturer>
 		<rom name="Hyper Dunk - The Playoff Edition (Japan, Proto)(1994)(Konami).in" size="2097152" crc="db124bbb"/>
-		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="sidearms" sourcefile="megadrive/d_megadrive.cpp">
-		<comment>Homebrew</comment>
-		<description>Hyper Dyne Side Arms (HB, v1.3)</description>
-		<year>2026</year>
-		<manufacturer>rester159</manufacturer>
-		<rom name="Hyper Dyne Side Arms v1.3 (2026)(rester159).bin" size="2621440" crc="4016ab99"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -10631,6 +10703,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="lamulana" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>La-Mulana (HB)</description>
+		<year>2026</year>
+		<manufacturer>hombreimaginario</manufacturer>
+		<rom name="La-Mulana (2026)(hombreimaginario).bin" size="3407872" crc="3ff78925"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="laddersroom" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
 		<description>Ladders Room (HB)</description>
@@ -11277,6 +11358,15 @@
 		<year>1992</year>
 		<manufacturer>Electronic Arts</manufacturer>
 		<rom name="Lotus Turbo Challenge (Euro, USA)(1992)(Electronic Arts).bin" size="1048576" crc="b83ccb7a"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="luckydrop" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Lucky Drop! (HB)</description>
+		<year>2026</year>
+		<manufacturer>Mike Daw</manufacturer>
+		<rom name="Lucky Drop! (2026)(Mike Daw).bin" size="393216" crc="3060d2b0"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -11930,6 +12020,15 @@
 		<year>2016</year>
 		<manufacturer>The Mojon Twins</manufacturer>
 		<rom name="Mega Cheril Perils (2016)(The Mojon Twins).bin" size="2088832" crc="77afa0b1"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="mcommando" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Mega Commando (HB, v0.82b)</description>
+		<year>2026</year>
+		<manufacturer>MXRetroDev</manufacturer>
+		<rom name="Mega Commando v0.82b (2026)(MXRetroDev).bin" size="3276800" crc="4aa12954"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -13692,6 +13791,24 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="nemeshit" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Nemeshit (HB)</description>
+		<year>2026</year>
+		<manufacturer>Clankerbast Software</manufacturer>
+		<rom name="Nemeshit (2026)(Clankerbast Software).bin" size="4194304" crc="8f93aed2"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="neoglide" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Neo Glide (HB, v1.01)</description>
+		<year>2026</year>
+		<manufacturer>nicomegadrive</manufacturer>
+		<rom name="Neo Glide v1.01 (2026)(nicomegadrive).bin" size="1572864" crc="b46467b1"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="n3dgpebb" cloneof="pebble" romof="pebble" sourcefile="megadrive/d_megadrive.cpp">
 		<description>New 3D Golf Simulation - Pebble Beach no Hatou (Japan)</description>
 		<year>1993</year>
@@ -14040,6 +14157,15 @@
 		<year>1995</year>
 		<manufacturer>Sega</manufacturer>
 		<rom name="Nightmare Circus (Proto)(1995)(Sega).bin" size="4194304" crc="ee96f1b8"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="nightvein" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>NightVein (HB, Demo 1.0.7)</description>
+		<year>2025</year>
+		<manufacturer>Retro Hammer</manufacturer>
+		<rom name="NightVein Demo 1.0.7 (2025)(Retro Hammer).bin" size="1409024" crc="ff730f1b"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -14640,6 +14766,24 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="pang" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Pang (DavidGames) (HB, Beta v1.03)</description>
+		<year>2026</year>
+		<manufacturer>DavidGames</manufacturer>
+		<rom name="Pang Beta v1.03 (2026)(DavidGames).bin" size="1310720" crc="bdd4517a"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="pangoib" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Pang (Oldschool Is Beautiful) (HB, Beta 3)</description>
+		<year>2026</year>
+		<manufacturer>Oldschool Is Beautiful</manufacturer>
+		<rom name="Pang Beta 3 (2026)(Oldschool Is Beautiful).bin" size="3877096" crc="a789941b"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="pcottone" cloneof="pcotton" romof="pcotton" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Hack</comment>
 		<description>Panorama Cotton (Hack, English)</description>
@@ -14969,6 +15113,15 @@
 		<year>2025</year>
 		<manufacturer>WaterMelon</manufacturer>
 		<rom name="Paprium Minigame (2020)(WaterMelon).bin" size="524288" crc="57b0ffa4"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="parasol" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Parasol Stars (HB, v1.0 RC3)</description>
+		<year>2026</year>
+		<manufacturer>Oldschool Is Beautiful</manufacturer>
+		<rom name="Parasol Stars v1.0 RC3 (2026)(Oldschool Is Beautiful).bin" size="4194304" crc="181b816a"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -16380,6 +16533,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="quoridor" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Quoridor MD (HB)</description>
+		<year>2026</year>
+		<manufacturer>abadede919302</manufacturer>
+		<rom name="Quoridor MD (2026)(abadede919302).bin" size="262144" crc="e9f77007"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="rbibb93" sourcefile="megadrive/d_megadrive.cpp">
 		<description>R.B.I. Baseball '93 (USA)</description>
 		<year>1993</year>
@@ -17291,6 +17453,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="rodland" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Rodland (HB, Demo)</description>
+		<year>2026</year>
+		<manufacturer>format_c</manufacturer>
+		<rom name="Rodland Demo (2026)(format_c).bin" size="1048576" crc="4db093f3"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="mvpbb" sourcefile="megadrive/d_megadrive.cpp">
 		<description>Roger Clements MVP Baseball (USA)</description>
 		<year>1992</year>
@@ -17759,7 +17930,7 @@
 		<description>Scoff (HB, v2)</description>
 		<year>2026</year>
 		<manufacturer>Mike Daw</manufacturer>
-		<rom name="Scoff v2 (2026)(Mike Daw).bin" size="262144" crc="5a06186b"/>
+		<rom name="Scoff v2 (2026)(Mike Daw).bin" size="262144" crc="056b0644"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -18443,6 +18614,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="shinobi" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Shinobi (HB, v1.1)</description>
+		<year>2026</year>
+		<manufacturer>Oldschool Is Beautiful</manufacturer>
+		<rom name="Shinobi v1.1 (2026)(Oldschool Is Beautiful).bin" size="4194304" crc="e8989d45"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="shinobi3" sourcefile="megadrive/d_megadrive.cpp">
 		<description>Shinobi III: Return of the Ninja Master (Euro)</description>
 		<year>1993</year>
@@ -18627,6 +18807,15 @@
 		<year>2023</year>
 		<manufacturer>manu2097</manufacturer>
 		<rom name="Shylax v0.1 (2023)(manu2097).bin" size="1310720" crc="b29cf25d"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="sidearms" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Side Arms - Hyper Dyne (HB, v2.2)</description>
+		<year>2026</year>
+		<manufacturer>rester159</manufacturer>
+		<rom name="Side Arms - Hyper Dyne v2.2 (2026)(rester159).bin" size="4194304" crc="e48ffac5"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -20399,10 +20588,10 @@
 	</game>
 	<game name="sf248m" cloneof="sf2" romof="sf2" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter II' - Special Champion Edition - 48 Mbits (Hack, v1.1)</description>
+		<description>Street Fighter II' - Special Champion Edition - 48 MBits Blast Processing Edition (Hack, v2.2)</description>
 		<year>2026</year>
 		<manufacturer>marcel_law</manufacturer>
-		<rom name="Street Fighter II' - Special Champion Edition - 48 Mbits v1.1 (2026)(marcel_law).bin" size="6291456" crc="41d08c5b"/>
+		<rom name="Street Fighter II' - Special Champion Edition - 48 MBits Blast Processing Edition v2.2 (2026)(marcel_law).bin" size="6291456" crc="61f0ef0b"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22167,10 +22356,10 @@
 	</game>
 	<game name="tmntarcade" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Teenage Mutant Ninja Turtles: The Arcade Game (HB, v0.3.2)</description>
+		<description>Teenage Mutant Ninja Turtles: The Arcade Game (HB, v0.3.9d)</description>
 		<year>2026</year>
 		<manufacturer>Gustavo Valenzuela</manufacturer>
-		<rom name="Teenage Mutant Ninja Turtles - The Arcade Game v0.3.2 (2026)(Gustavo Valenzuela).bin" size="3276800" crc="72b939fb"/>
+		<rom name="Teenage Mutant Ninja Turtles - The Arcade Game v0.3.9d (2026)(Gustavo Valenzuela).bin" size="3932160" crc="8c1caf2e"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22395,10 +22584,10 @@
 	</game>
 	<game name="tetrisarc" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Tetris - Atari Games Arcade Port (HB, v1.02)</description>
+		<description>Tetris - Atari Games Arcade Port (HB, v1.04)</description>
 		<year>2026</year>
 		<manufacturer>ShinobiZ</manufacturer>
-		<rom name="Tetris - Atari Games Arcade Port v1.02 (2026)(ShinobiZ).bin" size="2097152" crc="4b5be3f5"/>
+		<rom name="Tetris - Atari Games Arcade Port v1.04 (2026)(ShinobiZ).bin" size="2097152" crc="1aad8339"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22408,6 +22597,15 @@
 		<year>2026</year>
 		<manufacturer>BillyTime! Games</manufacturer>
 		<rom name="Tetris Redux (2026)(BillyTime! Games).bin" size="262144" crc="b2d5bdb2"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="the8" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>The 8 (HB, Public Demo 1.0)</description>
+		<year>2026</year>
+		<manufacturer>Le Phil du Temps</manufacturer>
+		<rom name="The 8 Public Demo 1.0 (2026)(Le Phil du Temps).bin" size="1966080" crc="3fa96d14"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22603,6 +22801,24 @@
 		<year>1994</year>
 		<manufacturer>Fox Interactive</manufacturer>
 		<rom name="Tick, The (USA)(1994)(Fox Interactive).bin" size="2097152" crc="425132f0"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="tigeroad" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Tiger Road (hombreimaginario) (HB, 2026-10-23)</description>
+		<year>2026</year>
+		<manufacturer>hombreimaginario</manufacturer>
+		<rom name="Tiger Road 2026-10-23 (2026)(hombreimaginario).bin" size="2490368" crc="8db153ab"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="tigeroadoib" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Tiger Road (Oldschool Is Beautiful) (HB, Alpha)</description>
+		<year>2026</year>
+		<manufacturer>Oldschool Is Beautiful</manufacturer>
+		<rom name="Tiger Road Alpha (2026)(Oldschool Is Beautiful).bin" size="4194304" crc="e7a2835d"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -24519,10 +24735,10 @@
 	</game>
 	<game name="wboyarc" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Wonder Boy - Arcade Port (HB, v1.2)</description>
+		<description>Wonder Boy - Arcade Port (HB, v1.5)</description>
 		<year>2026</year>
 		<manufacturer>ShinobiZ</manufacturer>
-		<rom name="Wonder Boy - Arcade Port v1.2 (2026)(ShinobiZ).bin" size="2097152" crc="e8a52997"/>
+		<rom name="Wonder Boy - Arcade Port v1.5 (2026)(ShinobiZ).bin" size="2097152" crc="bf96b19b"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
