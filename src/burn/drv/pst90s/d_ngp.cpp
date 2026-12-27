@@ -2295,6 +2295,25 @@ struct BurnDriver BurnDrvngpc_ogrebatl = {
 	160, 152, 4, 3
 };
 
+// Legend of Ogre Battle Gaiden, The: Prince of Zenobia (Hack, English)
+// https://www.romhacking.net/translations/7835/
+static struct BurnRomInfo ngpc_ogrebatleRomDesc[] = {
+	{ "Legend of Ogre Battle Gaiden, The - Prince of Zenobia T-Eng (2026)(scienceandresearch).ngp", 2097152, 0xefb42439, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+};
+
+STDROMPICKEXT(ngpc_ogrebatle, ngpc_ogrebatle, ngpc_ngp)
+STD_ROM_FN(ngpc_ogrebatle)
+
+struct BurnDriver BurnDrvngpc_ogrebatle = {
+	"ngp_ogrebatle", "ngp_ogrebatl", "ngp_ngp", NULL, "2026",
+	"Legend of Ogre Battle Gaiden, The: Prince of Zenobia (Hack, English)\0", NULL, "scienceandresearch", "NeoGeo Pocket Color",
+	NULL, NULL, NULL, NULL,
+	BDF_GAME_WORKING | BDF_CLONE | BDF_HACK, 1, HARDWARE_SNK_NGPC, GBF_RPG | GBF_STRATEGY, 0,
+	NgpGetZipName, ngpc_ogrebatleRomInfo, ngpc_ogrebatleRomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
+	DrvInit, DrvExit, DrvFrame, k1geDraw, DrvScan, &BurnRecalc, 0x1000,
+	160, 152, 4, 3
+};
+
 // Pachinko Hisshou Guide: Pocket Parlor (Japan)
 static struct BurnRomInfo ngpc_pachinkoRomDesc[] = {
 	{ "Pachinko Hisshou Guide - Pocket Parlor (Japan)(1999)(Japan Vistec).ngp", 0x100000, 0xc3d6b28b, 1 | BRF_PRG | BRF_ESS }, // Cartridge
@@ -3328,9 +3347,9 @@ struct BurnDriverX BurnDrvngpc_ppaa01 = {
 // Aftermarket/Homebrew Games
 // --------------------------
 
-// 2048 (HB, v1.1)
+// 2048 (HB, v1.2)
 static struct BurnRomInfo ngpc_2048RomDesc[] = {
-	{ "2048 v1.1 (2026)(Hardhat Warrior).ngp", 2097152, 0xb40b0383, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+	{ "2048 v1.2 (2026)(Hardhat Warrior).ngp", 2097152, 0x396c7519, 1 | BRF_PRG | BRF_ESS }, // Cartridge
 };
 
 STDROMPICKEXT(ngpc_2048, ngpc_2048, ngpc_ngp)
@@ -3338,7 +3357,7 @@ STD_ROM_FN(ngpc_2048)
 
 struct BurnDriver BurnDrvngpc_2048 = {
 	"ngp_2048", NULL, "ngp_ngp", NULL, "2026",
-	"2048 (HB, v1.1)\0", NULL, "Hardhat Warrior", "NeoGeo Pocket Color",
+	"2048 (HB, v1.2)\0", NULL, "Hardhat Warrior", "NeoGeo Pocket Color",
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_HOMEBREW, 2, HARDWARE_SNK_NGPC, GBF_PUZZLE, 0,
 	NgpGetZipName, ngpc_2048RomInfo, ngpc_2048RomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
@@ -3564,7 +3583,7 @@ struct BurnDriver BurnDrvngpc_breakout = {
 
 // Bubble Bobble (HB, Demo)
 static struct BurnRomInfo ngpc_bublboblRomDesc[] = {
-	{ "Bubble Bobble Demo (2026)(Chris Ahchay).ngp", 2226982, 0x16d265b2, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+	{ "Bubble Bobble Demo (2026)(Chris Ahchay).ngp", 2230574, 0xc8bd0f41, 1 | BRF_PRG | BRF_ESS }, // Cartridge
 };
 
 STDROMPICKEXT(ngpc_bublbobl, ngpc_bublbobl, ngpc_ngp)
@@ -3798,7 +3817,7 @@ struct BurnDriver BurnDrvngpc_furry = {
 
 // Gardenia (HB, v1.4)
 static struct BurnRomInfo ngpc_gardeniaRomDesc[] = {
-	{ "Gardenia v1.4 (2026)(Chris Ahchay).ngp", 2097152, 0xef30cb24, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+	{ "Gardenia v1.4 (2026)(Chris Ahchay).ngp", 2097152, 0x6bf8b0aa, 1 | BRF_PRG | BRF_ESS }, // Cartridge
 };
 
 STDROMPICKEXT(ngpc_gardenia, ngpc_gardenia, ngpc_ngp)
@@ -4102,9 +4121,9 @@ struct BurnDriver BurnDrvngpc_mine = {
 	160, 152, 4, 3
 };
 
-// Minesweeper (HB, v1.0)
+// Minesweeper (HB, v1.1)
 static struct BurnRomInfo ngpc_minesweepRomDesc[] = {
-	{ "Minesweeper v1.0 (2026)(Hardhat Warrior).ngp", 2097152, 0x34d50e35, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+	{ "Minesweeper v1.1 (2026)(Hardhat Warrior).ngp", 2097152, 0xd2dcf62c, 1 | BRF_PRG | BRF_ESS }, // Cartridge
 };
 
 STDROMPICKEXT(ngpc_minesweep, ngpc_minesweep, ngpc_ngp)
@@ -4112,7 +4131,7 @@ STD_ROM_FN(ngpc_minesweep)
 
 struct BurnDriver BurnDrvngpc_minesweep = {
 	"ngp_minesweep", NULL, "ngp_ngp", NULL, "2026",
-	"Minesweeper (HB, v1.0)\0", NULL, "Hardhat Warrior", "NeoGeo Pocket Color",
+	"Minesweeper (HB, v1.1)\0", NULL, "Hardhat Warrior", "NeoGeo Pocket Color",
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_HOMEBREW, 1, HARDWARE_SNK_NGPC, GBF_PUZZLE, 0,
 	NgpGetZipName, ngpc_minesweepRomInfo, ngpc_minesweepRomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
@@ -4156,9 +4175,9 @@ struct BurnDriver BurnDrvngpc_neurasm = {
 	160, 152, 4, 3
 };
 
-// Neo Bowling (HB)
+// Neo Bowling (HB, v0.9)
 static struct BurnRomInfo ngpc_neobowlingRomDesc[] = {
-	{ "Neo Bowling (2026)(Hardhat Warrior).ngp", 2097152, 0xdf4d1720, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+	{ "Neo Bowling v0.9 (2026)(Hardhat Warrior).ngp", 2097152, 0x90e9e1cb, 1 | BRF_PRG | BRF_ESS }, // Cartridge
 };
 
 STDROMPICKEXT(ngpc_neobowling, ngpc_neobowling, ngpc_ngp)
@@ -4166,10 +4185,28 @@ STD_ROM_FN(ngpc_neobowling)
 
 struct BurnDriver BurnDrvngpc_neobowling = {
 	"ngp_neobowling", NULL, "ngp_ngp", NULL, "2026",
-	"Neo Bowling (HB)\0", NULL, "Hardhat Warrior", "NeoGeo Pocket Color",
+	"Neo Bowling (HB, v0.9)\0", NULL, "Hardhat Warrior", "NeoGeo Pocket Color",
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_HOMEBREW, 2, HARDWARE_SNK_NGPC, GBF_SPORTSMISC, 0,
 	NgpGetZipName, ngpc_neobowlingRomInfo, ngpc_neobowlingRomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
+	DrvInit, DrvExit, DrvFrame, k1geDraw, DrvScan, &BurnRecalc, 0x1000,
+	160, 152, 4, 3
+};
+
+// Neo Bowling (HB, Beta)
+static struct BurnRomInfo ngpc_neobowlingbRomDesc[] = {
+	{ "Neo Bowling Beta (2026)(Hardhat Warrior).ngp", 2097152, 0xdf4d1720, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+};
+
+STDROMPICKEXT(ngpc_neobowlingb, ngpc_neobowlingb, ngpc_ngp)
+STD_ROM_FN(ngpc_neobowlingb)
+
+struct BurnDriver BurnDrvngpc_neobowlingb = {
+	"ngp_neobowlingb", "ngp_neobowling", "ngp_ngp", NULL, "2026",
+	"Neo Bowling (HB, Beta)\0", NULL, "Hardhat Warrior", "NeoGeo Pocket Color",
+	NULL, NULL, NULL, NULL,
+	BDF_GAME_WORKING | BDF_CLONE | BDF_HOMEBREW, 2, HARDWARE_SNK_NGPC, GBF_SPORTSMISC, 0,
+	NgpGetZipName, ngpc_neobowlingbRomInfo, ngpc_neobowlingbRomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
 	DrvInit, DrvExit, DrvFrame, k1geDraw, DrvScan, &BurnRecalc, 0x1000,
 	160, 152, 4, 3
 };
@@ -4210,9 +4247,9 @@ struct BurnDriver BurnDrvngpc_neotris = {
 	160, 152, 4, 3
 };
 
-// Over Rev (HB, v1.0)
+// Over Rev (HB, v2.0)
 static struct BurnRomInfo ngpc_overrevRomDesc[] = {
-	{ "Over Rev v1.0 (2026)(Tixul).ngp", 2097152, 0x41722bb0, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+	{ "Over Rev v2.0 (2026)(Tixul).ngp", 2097152, 0xbd6dcde5, 1 | BRF_PRG | BRF_ESS }, // Cartridge
 };
 
 STDROMPICKEXT(ngpc_overrev, ngpc_overrev, ngpc_ngp)
@@ -4220,7 +4257,7 @@ STD_ROM_FN(ngpc_overrev)
 
 struct BurnDriver BurnDrvngpc_overrev = {
 	"ngp_overrev", NULL, "ngp_ngp", NULL, "2026",
-	"Over Rev (HB, v1.0)\0", NULL, "Tixul", "NeoGeo Pocket Color",
+	"Over Rev (HB, v2.0)\0", NULL, "Tixul", "NeoGeo Pocket Color",
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_HOMEBREW, 2, HARDWARE_SNK_NGPC, GBF_RACING, 0,
 	NgpGetZipName, ngpc_overrevRomInfo, ngpc_overrevRomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
@@ -4260,6 +4297,24 @@ struct BurnDriver BurnDrvngpc_pacmanpd = {
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_HOMEBREW, 1, HARDWARE_SNK_NGPC, GBF_ACTION | GBF_MAZE, 0,
 	NgpGetZipName, ngpc_pacmanpdRomInfo, ngpc_pacmanpdRomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
+	DrvInit, DrvExit, DrvFrame, k1geDraw, DrvScan, &BurnRecalc, 0x1000,
+	160, 152, 4, 3
+};
+
+// Prince of Persia (HB)
+static struct BurnRomInfo ngpc_princeperRomDesc[] = {
+	{ "Prince of Persia (2026)(JAJABINX35).ngp", 2097152, 0xc381be55, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+};
+
+STDROMPICKEXT(ngpc_princeper, ngpc_princeper, ngpc_ngp)
+STD_ROM_FN(ngpc_princeper)
+
+struct BurnDriver BurnDrvngpc_princeper = {
+	"ngp_princeper", NULL, "ngp_ngp", NULL, "2026",
+	"Prince of Persia (HB)\0", NULL, "JAJABINX35", "NeoGeo Pocket Color",
+	NULL, NULL, NULL, NULL,
+	BDF_GAME_WORKING | BDF_HOMEBREW, 1, HARDWARE_SNK_NGPC, GBF_ADV | GBF_PLATFORM, 0,
+	NgpGetZipName, ngpc_princeperRomInfo, ngpc_princeperRomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
 	DrvInit, DrvExit, DrvFrame, k1geDraw, DrvScan, &BurnRecalc, 0x1000,
 	160, 152, 4, 3
 };
@@ -4390,6 +4445,24 @@ struct BurnDriver BurnDrvngpc_sodchess = {
 	160, 152, 4, 3
 };
 
+// Sokoban (HB, v1.0)
+static struct BurnRomInfo ngpc_sokobanRomDesc[] = {
+	{ "Sokoban v1.0 (2026)(Hardhat Warrior).ngp", 2097152, 0x324de189, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+};
+
+STDROMPICKEXT(ngpc_sokoban, ngpc_sokoban, ngpc_ngp)
+STD_ROM_FN(ngpc_sokoban)
+
+struct BurnDriver BurnDrvngpc_sokoban = {
+	"ngp_sokoban", NULL, "ngp_ngp", NULL, "2026",
+	"Sokoban (HB, v1.0)\0", NULL, "Hardhat Warrior", "NeoGeo Pocket Color",
+	NULL, NULL, NULL, NULL,
+	BDF_GAME_WORKING | BDF_HOMEBREW, 2, HARDWARE_SNK_NGPC, GBF_PUZZLE, 0,
+	NgpGetZipName, ngpc_sokobanRomInfo, ngpc_sokobanRomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
+	DrvInit, DrvExit, DrvFrame, k1geDraw, DrvScan, &BurnRecalc, 0x1000,
+	160, 152, 4, 3
+};
+
 // Solitaire (HB)
 static struct BurnRomInfo ngpc_solitaireRomDesc[] = {
 	{ "Solitaire (2000)(Ivan Mackintosh).ngp", 32768, 0x412be1aa, 1 | BRF_PRG | BRF_ESS }, // Cartridge
@@ -4426,9 +4499,9 @@ struct BurnDriver BurnDrvngpc_spaceinv = {
 	160, 152, 4, 3
 };
 
-// Sudoku (HB, v1.0)
+// Sudoku (HB, v1.1)
 static struct BurnRomInfo ngpc_sudokuRomDesc[] = {
-	{ "Sudoku v1.0 (2026)(Hardhat Warrior).ngp", 2097152, 0xe637b177, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+	{ "Sudoku v1.1 (2026)(Hardhat Warrior).ngp", 2097152, 0x42db8680, 1 | BRF_PRG | BRF_ESS }, // Cartridge
 };
 
 STDROMPICKEXT(ngpc_sudoku, ngpc_sudoku, ngpc_ngp)
@@ -4436,7 +4509,7 @@ STD_ROM_FN(ngpc_sudoku)
 
 struct BurnDriver BurnDrvngpc_sudoku = {
 	"ngp_sudoku", NULL, "ngp_ngp", NULL, "2026",
-	"Sudoku (HB, v1.0)\0", NULL, "Hardhat Warrior", "NeoGeo Pocket Color",
+	"Sudoku (HB, v1.1)\0", NULL, "Hardhat Warrior", "NeoGeo Pocket Color",
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_HOMEBREW, 1, HARDWARE_SNK_NGPC, GBF_PUZZLE, 0,
 	NgpGetZipName, ngpc_sudokuRomInfo, ngpc_sudokuRomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
@@ -4552,9 +4625,9 @@ struct BurnDriver BurnDrvngpc_uchotosm = {
 	160, 152, 4, 3
 };
 
-// Xenon 2: Megablast (HB)
+// Xenon 2: Megablast (HB, v0.7.1)
 static struct BurnRomInfo ngpc_xenon2RomDesc[] = {
-	{ "Xenon 2 - Megablast (2026)(Napomex).ngp", 1699089, 0x134628f3, 1 | BRF_PRG | BRF_ESS }, // Cartridge
+	{ "Xenon 2 - Megablast v0.7.1 (2026)(Napomex).ngp", 3099740, 0x8467cea5, 1 | BRF_PRG | BRF_ESS }, // Cartridge
 };
 
 STDROMPICKEXT(ngpc_xenon2, ngpc_xenon2, ngpc_ngp)
@@ -4562,7 +4635,7 @@ STD_ROM_FN(ngpc_xenon2)
 
 struct BurnDriver BurnDrvngpc_xenon2 = {
 	"ngp_xenon2", NULL, "ngp_ngp", NULL, "2026",
-	"Xenon 2: Megablast (HB)\0", NULL, "Napomex", "NeoGeo Pocket Color",
+	"Xenon 2: Megablast (HB, v0.7.1)\0", NULL, "Napomex", "NeoGeo Pocket Color",
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_HOMEBREW, 1, HARDWARE_SNK_NGPC, GBF_VERSHOOT, 0,
 	NgpGetZipName, ngpc_xenon2RomInfo, ngpc_xenon2RomName, NULL, NULL, NULL, NULL, NgpInputInfo, NgpDIPInfo,
