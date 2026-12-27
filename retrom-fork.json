@@ -8,11 +8,11 @@
       "role": "core",
       "repository": "https://github.com/libretro/FBNeo",
       "refType": "COMMIT",
-      "ref": "6e7b7ea6c61a594fbaf2a2071dff326290fedcd1",
-      "commit": "6e7b7ea6c61a594fbaf2a2071dff326290fedcd1"
+      "ref": "32958a89abd645ed20387c8d31d21ede3bc48161",
+      "commit": "32958a89abd645ed20387c8d31d21ede3bc48161"
     }
   ],
-  "releaseTagPattern": "^retrom-core-g6e7b7ea6c61a-r[1-9][0-9]*(-rc\\.[1-9][0-9]*)?$",
+  "releaseTagPattern": "^retrom-core-g32958a89abd6-r[1-9][0-9]*(-rc\\.[1-9][0-9]*)?$",
   "adapterAbi": "emulatorjs-content-result-v1",
   "releaseAssets": [
     "fbneo-wasm.data",

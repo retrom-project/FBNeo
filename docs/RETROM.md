@@ -29,10 +29,10 @@ acceptance and explicit publication authorization remain required before tagging
 ## Upstream synchronization
 
 The core baseline is libretro/FBNeo commit
-`6e7b7ea6c61a594fbaf2a2071dff326290fedcd1` (2026-10-10). It is merged into
+`32958a89abd645ed20387c8d31d21ede3bc48161` (2026-10-26). It is merged into
 the existing `retrom/gd5f072e147cf` maintenance line; the branch name records
 its origin, while `retrom-fork.json` records the current source baseline.
-New releases use `retrom-core-g6e7b7ea6c61a-rN`; existing tags remain immutable.
+New releases use `retrom-core-g32958a89abd6-rN`; existing tags remain immutable.
 
 The EmulatorJS Emscripten thread flags and optimization settings from
 `d5f072e147cfd01cb7c095470fd9c5c2697753d8` remain in the build. The pinned

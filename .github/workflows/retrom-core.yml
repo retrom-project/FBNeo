@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [retrom/gd5f072e147cf]
   push:
-    tags: [retrom-core-g6e7b7ea6c61a-r*]
+    tags: [retrom-core-g32958a89abd6-r*]
 permissions:
   contents: read
 jobs:
